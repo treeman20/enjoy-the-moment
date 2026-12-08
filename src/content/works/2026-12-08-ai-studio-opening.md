@@ -35,9 +35,16 @@ captions: "\n\n\n\n\n\n\n\n參考：日治時期老照片（上色：臺灣古�
 
 【圖 2-3】
 
+<video class="clip" src="/media/works/2026-12-08-ai-studio-opening/video-3.mp4" poster="/media/works/2026-12-08-ai-studio-opening/video-3.jpg" controls playsinline preload="metadata"></video>
+
 後來，幾位朋友也陸續來了。兩位紋面女子並肩站著，頭巾的綁法各不相同。三位阿美族女性一字排開，我把燈往旁邊挪了些，她們胸前的珠串便一顆一顆亮了起來。那位叼著煙斗的太魯閣族朋友，把長槍往腳邊一立，我原本想請他調整姿勢，看了一眼觀景窗，決定直接按快門。還有一位戴著高羽冠的朋友，我往後退了兩步，才把羽尖和鞋底都收進畫面。
 
 【圖 4-8】
+
+<div class="clip-pair">
+<video class="clip" src="/media/works/2026-12-08-ai-studio-opening/video-1.mp4" poster="/media/works/2026-12-08-ai-studio-opening/video-1.jpg" controls playsinline preload="metadata"></video>
+<video class="clip" src="/media/works/2026-12-08-ai-studio-opening/video-2.mp4" poster="/media/works/2026-12-08-ai-studio-opening/video-2.jpg" controls playsinline preload="metadata"></video>
+</div>
 
 收工前，我又翻回最早那張照片。她還站在樹下，手扶著枝條，望著畫面外頭。我忽然想知道，當年那位攝影師按下快門之前，她究竟看見了什麼？
 
