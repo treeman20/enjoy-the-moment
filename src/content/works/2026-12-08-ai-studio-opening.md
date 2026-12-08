@@ -42,8 +42,10 @@ captions: "\n\n\n\n\n\n\n\n參考：日治時期老照片（上色：臺灣古�
 【圖 4-8】
 
 <div class="clip-pair">
+<video class="clip" src="/media/works/2026-12-08-ai-studio-opening/video-4.mp4" poster="/media/works/2026-12-08-ai-studio-opening/video-4.jpg" controls playsinline preload="metadata"></video>
 <video class="clip" src="/media/works/2026-12-08-ai-studio-opening/video-1.mp4" poster="/media/works/2026-12-08-ai-studio-opening/video-1.jpg" controls playsinline preload="metadata"></video>
 <video class="clip" src="/media/works/2026-12-08-ai-studio-opening/video-2.mp4" poster="/media/works/2026-12-08-ai-studio-opening/video-2.jpg" controls playsinline preload="metadata"></video>
+<video class="clip" src="/media/works/2026-12-08-ai-studio-opening/video-5.mp4" poster="/media/works/2026-12-08-ai-studio-opening/video-5.jpg" controls playsinline preload="metadata"></video>
 </div>
 
 收工前，我又翻回最早那張照片。她還站在樹下，手扶著枝條，望著畫面外頭。我忽然想知道，當年那位攝影師按下快門之前，她究竟看見了什麼？
