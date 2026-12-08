@@ -3,20 +3,20 @@ title: 《冷香丸》動畫製作參考：白棚裡的薛寶釵
 date: 2026-12-05
 category: AIGC作品
 summary: 學生的冷香丸歌曲動畫人物定裝困在動漫風格裡，於是我和 GPT 一起回到《紅樓夢》原著，考據寶釵的年紀、四季服裝與冷香丸的採集，做出角色設定、白棚舞台與八鏡分鏡，再交給 Grok 生成運鏡。
-cover: "https://north-glazer-864.notion.site/image/attachment%3A2ce3e146-81ad-4e2d-9fff-0b780e8f36ca%3A05-spring-peonies.png?table=block&id=42d45b43-cda2-8112-8e2c-cdb59e13613a&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
+cover: "/media/works/2026-12-05-cold-fragrance-pill/01.webp"
 tools: GPT、Grok
 draft: false
 gallery:
-  - "https://north-glazer-864.notion.site/image/attachment%3A8ecf8e6c-96f8-48cb-8c8c-15a146183610%3A01-character-model.png?table=block&id=42d45b43-cda2-8155-b475-d1cd6964ffab&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3A34926720-c8a3-4f56-9eec-9a7936a3872f%3A02-seasonal-wardrobe.png?table=block&id=42d45b43-cda2-813e-81e1-f74f90872a89&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3A43bedbe3-44cc-41a0-9e9d-1a9b17d409c0%3A04-white-stage.png?table=block&id=42d45b43-cda2-8105-bfbe-de6364cf1d88&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3A2ce3e146-81ad-4e2d-9fff-0b780e8f36ca%3A05-spring-peonies.png?table=block&id=42d45b43-cda2-8112-8e2c-cdb59e13613a&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3A4a4715cf-4dbb-4e65-8fed-bdc184270f08%3A06-summer-lotus.png?table=block&id=42d45b43-cda2-8144-bec4-cc9067d84eee&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3A593fd5f3-eeed-463c-9166-775195a528ea%3A07-winter-plum-revised.png?table=block&id=42d45b43-cda2-81e5-af12-dd08e5746856&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3A915a9bf6-8241-4d56-a607-f1a61c0d5120%3A03-garden-studies.png?table=block&id=42d45b43-cda2-81b8-8c48-e98316f47327&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3Ad1eb6ecc-d96d-40fa-96f1-a0f635e27099%3A08-blue-robe-study.png?table=block&id=42d45b43-cda2-8148-ba91-c83faa36e8cf&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3Ad8e62172-f659-492c-ae32-83066365baef%3A09-fan-gesture.png?table=block&id=42d45b43-cda2-8130-a7ac-cbff464fc544&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
-  - "https://north-glazer-864.notion.site/image/attachment%3Ad521f561-8d85-48a4-b69f-e27d31b12c02%3A10-early-character-board.png?table=block&id=42d45b43-cda2-8162-b2e8-ea7f39dbe421&spaceId=21101ec4-e3f6-4539-9e0c-3912c3f7b69b&width=2000&userId=&cache=v2"
+  - "/media/works/2026-12-05-cold-fragrance-pill/02.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/03.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/04.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/01.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/05.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/06.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/07.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/08.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/09.webp"
+  - "/media/works/2026-12-05-cold-fragrance-pill/10.webp"
 captions: "最新版角色設定圖｜四視角、三種表情、持扇及服裝細節\n薛寶釵四季服裝與固定髮式（左起春、夏、秋、冬）\n極簡白棚四季舞台總覽\n01｜春・白牡丹田：春裝寶釵蹲姿採蕊\n03｜夏・白荷裝置：夏裝寶釵持瓷碗採荷蕊\n07｜冬・多枝白梅：冬裝寶釵抬眼托花\n江南花園版｜四時場景與植物考據\n前期棚拍試作｜藍袍白裙\n前期姿態練習｜側身持扇全身照\n早期角色設定｜髮式修訂前"
 ---
 請學生製作有關冷香丸的歌曲動畫，傳來的人物定裝似乎困在動漫之間的風格，通俗欠缺特色！
