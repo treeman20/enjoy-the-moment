@@ -27,9 +27,9 @@ captions: "最新版角色設定圖｜四視角、三種表情、持扇及服裝
 
 人物場景選擇大片留白，想處理成白色攝影棚、舞台劇的感覺！跟大量的寫實 AI 短劇拉出一個距離！
 
-<div class="video"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F1640556147%2Fvideos%2F188609851254464%2F&show_text=false&width=1280" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>
+<video class="clip" src="/media/works/2026-12-05-cold-fragrance-pill/video-1.mp4" poster="/media/works/2026-12-05-cold-fragrance-pill/video-1.jpg" controls playsinline preload="metadata"></video>
 
-<div class="video"><iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F1640556147%2Fvideos%2F192738740491949%2F&show_text=false&width=1280" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>
+<video class="clip" src="/media/works/2026-12-05-cold-fragrance-pill/video-2.mp4" poster="/media/works/2026-12-05-cold-fragrance-pill/video-2.jpg" controls playsinline preload="metadata"></video>
 
 以下是我為了指導學生製作影片，整理給他的說明文字與圖片。
 
