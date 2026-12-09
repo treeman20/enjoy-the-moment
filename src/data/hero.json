@@ -1,0 +1,15 @@
+{
+  "eyebrow": "TREEMAN · PHOTOGRAPHY × AIGC",
+  "heading": "花開堪折，\n且看此刻",
+  "text": "趙樹人的影像與 AIGC 創作集。從台灣的四季田野，到 AI 重新演出的神話、文學與老照片，每一個系列都從一個念頭開始。",
+  "interval": 7,
+  "slides": [
+    { "work": "2026-12-08-ai-studio-opening", "video": "/media/works/2026-12-08-ai-studio-opening/video-3.mp4", "image": "/media/works/2026-12-08-ai-studio-opening/video-3.jpg", "position": "50% 35%" },
+    { "work": "2026-12-05-cold-fragrance-pill", "video": "/media/works/2026-12-05-cold-fragrance-pill/video-1.mp4", "image": "/media/works/2026-12-05-cold-fragrance-pill/video-1.jpg", "position": "60% 50%" },
+    { "work": "2026-11-08-flower-day", "image": "/media/works/2026-11-08-flower-day/01.webp", "position": "50% 50%" },
+    { "work": "2026-04-13-nuwa-character-design", "video": "/media/works/2026-04-13-nuwa-character-design/video-1.mp4", "image": "/media/works/2026-04-13-nuwa-character-design/video-1.jpg", "position": "50% 50%" },
+    { "work": "2025-07-10-digital-danqing", "image": "/media/works/2025-07-10-digital-danqing/47.webp", "position": "50% 40%" },
+    { "work": "2026-05-29-rukai-girl-clouded-leopard", "video": "/media/works/2026-05-29-rukai-girl-clouded-leopard/video-1.mp4", "image": "/media/works/2026-05-29-rukai-girl-clouded-leopard/video-1.jpg", "position": "50% 50%" },
+    { "work": "2026-05-31-shanxiao-shuimei", "video": "/media/works/2026-05-31-shanxiao-shuimei/video-1.mp4", "image": "/media/works/2026-05-31-shanxiao-shuimei/video-1.jpg", "position": "50% 50%" }
+  ]
+}

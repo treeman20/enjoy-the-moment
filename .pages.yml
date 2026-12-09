@@ -143,3 +143,40 @@ content:
           - name: note
             label: 說明
             type: text
+
+  - name: hero
+    label: 首頁大圖輪播
+    type: file
+    path: src/data/hero.json
+    format: json
+    fields:
+      - name: eyebrow
+        label: 小標（英文字母會自動大寫）
+        type: string
+      - name: heading
+        label: 大標題（換行即分行）
+        type: text
+      - name: text
+        label: 介紹文字
+        type: text
+      - name: interval
+        label: 圖片停留秒數（影片會播完才換）
+        type: number
+      - name: slides
+        label: 輪播項目（依序播放）
+        type: object
+        list: true
+        fields:
+          - name: work
+            label: 連到哪篇文章（填文章檔名，不含 .md，例如 2026-12-08-ai-studio-opening）
+            type: string
+            required: true
+          - name: video
+            label: 背景影片（可留空，留空就只放圖片）
+            type: string
+          - name: image
+            label: 圖片（影片載入前的封面，或純圖片輪播）
+            type: image
+          - name: position
+            label: 畫面對齊位置（例如 50% 30%，數字越小越靠上／左）
+            type: string

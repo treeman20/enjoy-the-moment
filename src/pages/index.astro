@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Tabs from '../components/Tabs.astro';
+import Hero from '../components/Hero.astro';
 import StoryList from '../components/StoryList.astro';
 import site from '../data/site.json';
 import { getWorks, coverOf } from '../lib/works';
@@ -16,11 +17,8 @@ const jsonLd = {
 };
 ---
 <Base description={site.description} image={works[0] ? coverOf(works[0]) : undefined} jsonLd={jsonLd}>
-  <section class="pub-head container">
-    <h1>{site.title}</h1>
-    <p>{site.tagline}</p>
-    <div class="by">{site.author}・攝影與AI創作系列</div>
-  </section>
+  <Hero />
+  <div id="works"></div>
   <Tabs />
   <div class="container">
     <StoryList works={works} featureFirst />

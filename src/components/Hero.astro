@@ -1,0 +1,98 @@
+---
+import hero from '../data/hero.json';
+import { getWorks } from '../lib/works';
+
+const works = await getWorks();
+const bySlug = new Map(works.map((w) => [w.id, w]));
+const slides = hero.slides
+  .map((s) => ({ ...s, w: bySlug.get(s.work) }))
+  .filter((s) => s.w && (s.video || s.image));
+const lines = hero.heading.split('\n');
+---
+<section class="hero" aria-label="精選作品" data-interval={hero.interval || 7}>
+  {slides.map((s, i) => s.video ? (
+    <video class:list={['bg', { on: i === 0 }]} data-slide={i} src={i === 0 ? s.video : undefined} data-src={s.video}
+      poster={s.image} muted playsinline preload={i === 0 ? 'auto' : 'none'} aria-hidden="true"
+      style={`object-position:${s.position || '50% 50%'}`}></video>
+  ) : (
+    <img class:list={['bg', { on: i === 0 }]} data-slide={i} src={s.image} alt="" aria-hidden="true"
+      loading={i === 0 ? 'eager' : 'lazy'} style={`object-position:${s.position || '50% 50%'}`} />
+  ))}
+  <div class="hero-shade"></div>
+  <div class="container hero-copy">
+    <p class="hero-eyebrow">{hero.eyebrow}</p>
+    <h1>{lines.map((l, i) => <>{i > 0 && <br />}{l}</>)}</h1>
+    <p class="hero-text">{hero.text}</p>
+    <div class="hero-btns">
+      <a class="hbtn solid" href="#works">瀏覽作品</a>
+      <a class="hbtn ghost" href="/about/">關於我</a>
+    </div>
+  </div>
+  <div class="hero-cap">
+    <a class="hero-link" href={`/works/${slides[0].w.id}/`}>
+      <span class="hero-cat">{slides[0].w.data.category}</span><span class="hero-title">{slides[0].w.data.title}</span> →
+    </a>
+    <div class="hero-dots" role="tablist">
+      {slides.map((s, i) => (
+        <button type="button" class:list={[{ on: i === 0 }]} data-dot={i}
+          data-href={`/works/${s.w.id}/`} data-title={s.w.data.title} data-cat={s.w.data.category}
+          aria-label={`第 ${i + 1} 張：${s.w.data.title}`}></button>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  const hero = document.querySelector<HTMLElement>('.hero');
+  if (hero) {
+    const bgs = [...hero.querySelectorAll<HTMLElement>('.bg')];
+    const dots = [...hero.querySelectorAll<HTMLButtonElement>('.hero-dots button')];
+    const link = hero.querySelector<HTMLAnchorElement>('.hero-link')!;
+    const interval = Number(hero.dataset.interval || 7) * 1000;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let cur = 0, timer = 0;
+
+    const play = (el: HTMLElement) => {
+      if (!(el instanceof HTMLVideoElement) || still) return false;
+      if (!el.src) el.src = el.dataset.src!;
+      el.currentTime = 0;
+      el.play().catch(() => {});
+      return true;
+    };
+    const go = (n: number) => {
+      const prev = bgs[cur];
+      cur = (n + bgs.length) % bgs.length;
+      bgs.forEach((b, i) => b.classList.toggle('on', i === cur));
+      dots.forEach((d, i) => d.classList.toggle('on', i === cur));
+      const d = dots[cur];
+      link.href = d.dataset.href!;
+      link.querySelector('.hero-cat')!.textContent = d.dataset.cat!;
+      link.querySelector('.hero-title')!.textContent = d.dataset.title!;
+      if (prev instanceof HTMLVideoElement && prev !== bgs[cur]) setTimeout(() => prev.pause(), 1200);
+      schedule();
+    };
+    const schedule = () => {
+      clearTimeout(timer);
+      if (still) return;
+      const el = bgs[cur];
+      if (play(el)) {
+        const v = el as HTMLVideoElement;
+        // 影片播完再換下一張；保險上限 20 秒
+        v.onended = () => go(cur + 1);
+        timer = window.setTimeout(() => go(cur + 1), 20000);
+      } else {
+        timer = window.setTimeout(() => go(cur + 1), interval);
+      }
+      // 預先載入下一支影片
+      const nx = bgs[(cur + 1) % bgs.length];
+      if (nx instanceof HTMLVideoElement && !nx.src) { nx.src = nx.dataset.src!; nx.preload = 'auto'; }
+    };
+    dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+    document.addEventListener('visibilitychange', () => {
+      const el = bgs[cur];
+      if (document.hidden) { clearTimeout(timer); if (el instanceof HTMLVideoElement) el.pause(); }
+      else schedule();
+    });
+    schedule();
+  }
+</script>
